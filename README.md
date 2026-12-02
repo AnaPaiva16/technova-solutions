@@ -15,6 +15,14 @@ O **TechNova Solutions** é um website institucional moderno e responsivo, proje
 
 ---
 
+## 🎨 Planejamento Visual (Wireframe)
+
+Abaixo está o protótipo estrutural desenvolvido antes da codificação para definir a hierarquia visual e a distribuição dos elementos na página:
+
+![Wireframe do Projeto TechNova Solutions](./wireframe.png)
+
+---
+
 ## ✨ Funcionalidades
 
 * **Navegação Intuitiva:** Menu principal estruturado para acesso rápido às seções.
@@ -50,14 +58,31 @@ technova-solutions/
 
 ---
 
+## ♿ Boas Práticas e Otimização
+
+* **Semântica HTML5:** Uso adequado de tags estruturais (`<header>`, `<nav>`, `<main>`, `<section>`, `<article>`, `<footer>`) e hierarquia correta de títulos (`<h1>` a `<h3>`).
+* **Acessibilidade (A11y):** Imagens com textos alternativos descritivos (`alt`), labels associados aos campos de formulário e contraste adequado.
+* **Performance:** Utilização de imagens otimizadas no formato moderno `.webp` para carregamento rápido.
+
+---
+
 ## ✅ Validação W3C
 
 Os códigos foram verificados utilizando os validadores oficiais da W3C para garantir conformidade com os padrões web:
 
-* **HTML5:** *[Resultado HTML5](https://validator.w3.org/nu/?level=warning&doc=https%3A%2F%2Fgithub.com%2FAnaPaiva16%2Ftechnova-solutions#textarea)*
+* **HTML5:** *[Resultado HTML5](https://w3.org)*
 * **CSS3:** *[Resultado CSS3](https://jigsaw.w3.org/css-validator/validator?uri=https%3A%2F%2Fanapaiva16.github.io%2Ftechnova-solutions%2F&profile=css3svg&usermedium=all&warning=1&vextwarning=&lang=pt-BR)*
 
+### 📸 Evidências da Validação (Prints)
+
+#### Validação HTML5
+![Validação W3C HTML5](./img/validacao-html.png)
+
+#### Validação CSS3
+![Validação W3C CSS3](./img/validacao-css.png)
+
 ---
+
 ## 🌐 Links do Projeto
 
 * **Repositório no GitHub:** [Acessar código-fonte](https://github.com/AnaPaiva16/technova-solutions)
