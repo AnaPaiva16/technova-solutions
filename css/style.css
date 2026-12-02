@@ -42,6 +42,12 @@ h2 {
     text-align: center;
 }
 
+.nome-membro {
+  font-size: 1.3rem;   
+  font-weight: bold;     
+}
+
+
 .secao-descricao {
     text-align: center;
     max-width: 800px;
