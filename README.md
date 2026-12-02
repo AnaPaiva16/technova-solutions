@@ -70,7 +70,7 @@ technova-solutions/
 
 Os códigos foram verificados utilizando os validadores oficiais da W3C para garantir conformidade com os padrões web:
 
-* **HTML5:** *[Resultado HTML5](https://w3.org)*
+* **HTML5:** *[Resultado HTML5](https://validator.w3.org/nu/?level=warning&doc=https%3A%2F%2Fanapaiva16.github.io%2Ftechnova-solutions%2F)*
 * **CSS3:** *[Resultado CSS3](https://jigsaw.w3.org/css-validator/validator?uri=https%3A%2F%2Fanapaiva16.github.io%2Ftechnova-solutions%2F&profile=css3svg&usermedium=all&warning=1&vextwarning=&lang=pt-BR)*
 
 ### 📸 Evidências da Validação (Prints)
